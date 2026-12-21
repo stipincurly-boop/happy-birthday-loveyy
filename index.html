@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#edf5ff">
+  <title>Happy Birthday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-wash"></div>
+  <audio id="birthdayMusic" src="assets/music/birthday-music.mp3" loop></audio>
+  <main>
+    <section class="page active welcome-page" id="welcome">
+      <div class="decor tulip tulip-one">🌷</div>
+      <div class="decor tulip tulip-two">🌷</div>
+      <div class="welcome-card">
+        <p class="eyebrow">A little celebration made just for you</p>
+        <h1>Happy <span>Birthday,</span> Love!</h1>
+        <p class="intro">May your day bloom with happiness, love, and beautiful memories.</p>
+        <div class="cake-wrap">
+          <div class="cake">
+            <div class="candle">
+              <div class="flame" id="flame"></div>
+              <div class="wick"></div>
+            </div>
+            <div class="icing"></div>
+            <div class="cake-top"></div>
+            <div class="cake-middle"></div>
+            <div class="cake-bottom"></div>
+            <div class="cake-plate"></div>
+          </div>
+        </div>
+        <button class="primary-btn" id="blowCandle">Blow the candle ✨</button>
+        <p class="hint" id="blowHint">Close your eyes, make a wish, and tap when you're ready.</p>
+        <button class="primary-btn continue-btn hidden" id="toGallery">Continue to your memories</button>
+      </div>
+      <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+    </section>
+
+    <section class="page" id="gallery">
+      <div class="section-card">
+        <p class="eyebrow">Little moments, forever memories</p>
+        <h2>Our Photo Gallery</h2>
+        <p class="subtext">A few snapshots of moments worth keeping close.</p>
+        <div class="gallery-grid">
+          <figure><img src="assets/images/photo1.jpg" alt="Photo memory 1"><figcaption>First picture nato together hehe. ♡</figcaption></figure>
+          <figure><img src="assets/images/photo2.jpg" alt="Photo memory 2"><figcaption>First simba natong duha.</figcaption></figure>
+          <figure><img src="assets/images/photo3.jpg" alt="Photo memory 3"><figcaption>Our first photo booth nga wala namao HAHAHA.</figcaption></figure>
+          <figure><img src="assets/images/photo4.jpg" alt="Photo memory 4"><figcaption>First jollibee date nato HAHAHA.</figcaption></figure>
+          <figure><img src="assets/images/photo5.jpg" alt="Photo memory 5"><figcaption>Of course my favorite, our first anniversary picture huhu. 💙</figcaption></figure>
+        </div>
+        <button class="primary-btn" data-next="letter">Continue to your surprise</button>
+      </div>
+    </section>
+
+    <section class="page" id="letter">
+      <div class="section-card letter-section">
+        <p class="eyebrow">One last little surprise</p>
+        <h2>A Letter For You, Wifeyy!</h2>
+        <p class="subtext">There is something special waiting inside.</p>
+        <button class="envelope" id="envelope" aria-label="Open the envelope">
+          <span class="envelope-back"></span><span class="letter-peek">A little note for you…</span>
+          <span class="envelope-flap"></span><span class="envelope-front"></span><span class="envelope-seal">♡</span>
+        </button>
+        <p class="hint">Tap the envelope to open your letter</p>
+        <article class="paper" id="paper">
+          <div class="paper-flower">🌷</div>
+          <h3>To someone wonderful,</h3>
+          <p>Happy 21st birthday! I hope this new chapter brings you endless reasons to smile, courage to follow your dreams, and people who remind you how loved you are.</p>
+          <p>Thank you for being you. May your days be as lovely as a field of blue and white tulips, and may every little wish find its way to you.Thank you for being you. May your days be as lovely as a field of blue and white tulips, and may every little wish find its way to you.Thank you for being you. May your days be as lovely as a field of blue and white tulips, and may every little wish find its way to you.Thank you for being you. May your days be as lovely as a field of blue and white tulips, and may every little wish find its way to you.Thank you for being you. May your days be as lovely as a field of blue and white tulips, and may every little wish find its way to you.Thank you for being you. May your days be as lovely as a field of blue and white tulips, and may every little wish find its way to you.Thank you for being you. May your days be as lovely as a field of blue and white tulips, and may every little wish find its way to you.</p>
+          <p class="signoff">love, stephen. <span>♡</span></p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
